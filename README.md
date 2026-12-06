@@ -2,7 +2,7 @@
 
 **AI automation and workflow builder** in Greater Seattle, Washington.
 
-I map how a team really works, then build the system that runs it. Watching a workflow come together piece by piece feels like building with Lego.
+I map how a team really works, then build the system that runs it. Watching a workflow come together piece by piece feels like solving a puzzle.
 
 **Portfolio site:** https://chungymoon.github.io/portfolio/
 
