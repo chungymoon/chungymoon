@@ -8,7 +8,7 @@ I map how a team really works, then build the system that runs it. Watching a wo
 
 ## What I work with
 
-- Zapier and monday.com
+- ClickUp, monday.com, Notion and Zapier
 - Sierra Interactive CRM
 - Cron jobs, forms and formulas
 - Workflow mapping and process design
