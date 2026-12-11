@@ -1,6 +1,6 @@
 # Hi, I'm Chung Aro
 
-**AI automation and workflow builder** in Greater Seattle, Washington.
+**Project and operations coordinator and workflow builder** in Greater Seattle, Washington, with 6 years in real estate operations and transaction coordination.
 
 I map how a team really works, then build the system that runs it. Watching a workflow come together piece by piece feels like completing a puzzle, with a finished piece of art at the end.
 
@@ -46,7 +46,7 @@ Self-taught in automation, and finishing a degree in Business Administration.
 
 ## What I'm looking for
 
-Implementation, onboarding and automation roles where I help people adopt a tool and build their workflows with them, especially at startups with a mission in health or ministry.
+Project coordinator, workflow implementation and operations roles where I help people adopt a tool and build their workflows with them, especially at startups with a mission in health or ministry.
 
 ## Contact
 
